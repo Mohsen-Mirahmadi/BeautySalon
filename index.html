@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ماهرخ - سالن زیبایی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════════
+     HEADER
+══════════════════════════════════════════════════════════════ -->
+<header id="main-header">
+  <div class="logo">
+    ماهرخ
+    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/>
+      <circle cx="12" cy="9" r="2.5" fill="currentColor" stroke="none"/>
+    </svg>
+  </div>
+
+  <nav>
+    <a href="#hero">خانه</a>
+    <a href="#services">خدمات ما</a>
+    <a href="#gallery">گالری</a>
+    <a href="#about">درباره ما</a>
+    <a href="#testimonials">تماس با ما</a>
+  </nav>
+
+  <a href="#cta" class="btn btn-primary nav-cta">رزرو نوبت</a>
+</header>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="hero-eyebrow">سالن زیبایی</p>
+      <h1 class="hero-title">ماه<span>رخ</span></h1>
+      <p class="hero-subtitle">زیبایی را با خدمات حرفه‌ای تجربه کنید</p>
+      <p class="hero-desc">
+        ما با تیمی متخصص و استفاده از بهترین متریال‌ها، آماده ارائه خدمات به شما عزیزان هستیم.
+      </p>
+      <div class="hero-btns">
+        <a href="#cta" class="btn btn-primary">رزرو نوبت</a>
+        <a href="#services" class="btn btn-outline">مشاهده خدمات</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="hero-image-wrap" style="position:relative;">
+        <div class="img-placeholder" style="height:100%;">
+          <img src="./image/HeroWeb.png" alt="HeroImage">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     SERVICES
+══════════════════════════════════════════════════════════════ -->
+<section id="services">
+  <div class="section-header">
+    <h2>خدمات ما</h2>
+    <div class="section-divider"><span></span></div>
+  </div>
+
+  <div class="services-grid">
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     WHY US
+══════════════════════════════════════════════════════════════ -->
+<section id="why">
+  <div class="why-inner">
+    <div class="section-header">
+      <h2>چرا ما ؟</h2>
+      <div class="section-divider"><span></span></div>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">💎</div>
+        <h3>تیم متخصص</h3>
+        <p>متخصصین حرفه‌ای با سال‌ها تجربه در خدمات زیبایی</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌿</div>
+        <h3>محصولات با کیفیت</h3>
+        <p>استفاده از بهترین برندها و محصولات اصل</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌸</div>
+        <h3>محیط آرام و بهداشتی</h3>
+        <p>رعایت کامل اصول بهداشتی در تمام مراحل</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📱</div>
+        <h3>رزرو آنلاین</h3>
+        <p>نوبت‌دهی سریع و آسان از طریق سایت</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     GALLERY
+══════════════════════════════════════════════════════════════ -->
+<section id="gallery">
+  <div class="section-header">
+    <h2>گالری نمونه‌کارها</h2>
+    <div class="section-divider"><span></span></div>
+  </div>
+
+  <div class="gallery-filters">
+    <button class="filter-btn active" data-filter="all">همه</button>
+    <button class="filter-btn" data-filter="bride">گریم</button>
+    <button class="filter-btn" data-filter="updo">شینیون</button>
+    <button class="filter-btn" data-filter="color">رنگ مو</button>
+    <button class="filter-btn" data-filter="nail">ناخن</button>
+  </div>
+  <div class="gallery-grid"></div>
+
+  <div class="modal">
+    <span class="close">&times;</span>
+    <button class="prev-btn">&#10095;</button>
+    <img class="modal-img" src="" alt="">
+    <button class="next-btn">&#10094;</button>
+  </div>
+  <div class="gallery-more">
+    <button class="btn btn-outline" id="show-more">مشاهده تصاویر بیشتر</button>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════════════════════════════════ -->
+<section id="testimonials">
+  <div class="testimonials-inner">
+    <div class="section-header">
+      <h2>نظرات مشتریان</h2>
+      <div class="section-divider"><span></span></div>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">
+          بهترین تجربه گریم عروس و آرایشی که داشتم. تیم ماهرخ واقعاً حرفه‌ای و دلسوز هستند. قطعاً دوباره مراجعه خواهم کرد.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">👩</div>
+          <div>
+            <div class="author-name">سارا محمدی</div>
+            <div class="author-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">
+          محیط آرام و تمیز، پرسنل خوش‌رفتار و خوش‌برخورد. کار فیشیال صورتم فوق‌العاده بود. همه دوستانم رو معرفی کردم.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">👱‍♀️</div>
+          <div>
+            <div class="author-name">مریم رضایی</div>
+            <div class="author-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">
+          از رنگ و مش موهام خیلی همیشه همیشه ناراضی بودم، تا اینکه ماهرخ رو پیشنهاد دادن. الان عاشق موهامم!
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">🧕</div>
+          <div>
+            <div class="author-name">نگار حسینی</div>
+            <div class="author-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="testimonials-dots">
+      <div class="dot active" id="dot-0"></div>
+      <div class="dot" id="dot-1"></div>
+      <div class="dot" id="dot-2"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     CTA BANNER
+══════════════════════════════════════════════════════════════ -->
+<section id="cta">
+  <div class="cta-inner">
+    <h2>برای زیبایی خود وقت بگذارید</h2>
+    <p>همین الان نوبت خود را با ما رزرو کنید</p>
+
+    <div class="cta-phones">
+      <a href="tel:09123456789" class="cta-phone">   ۴۵۶۷ ۱۲۵ ۰۹۱۲📞</a>
+      <a href="tel:02112345678" class="cta-phone">   ۵۶۷۸ ۳۲۱ ۰۲۱📞</a>
+    </div>
+
+    <a href="https://eitaa.com/mirahmadi004" target="_blank"class="btn btn-white">رزرو آنلاین</a>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════════════════ -->
+<footer id="about">
+  <div class="footer-grid">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <div class="logo" style="color:#fff; margin-bottom:16px;">ماهرخ 🌸</div>
+      <p>
+        سالن زیبایی ماهرخ با ارائه خدمات زیبایی متنوع و حرفه‌ای، آماده پذیرش شما عزیزان است. آرامش، کیفیت و رضایت شما اولویت ماست.
+      </p>
+      <div class="footer-social">
+        <div class="social-btn">📸</div>
+        <div class="social-btn">✈️</div>
+        <div class="social-btn">💬</div>
+      </div>
+    </div>
+
+    <!-- دسترسی سریع -->
+    <div class="footer-col">
+      <h4>دسترسی سریع</h4>
+      <ul>
+        <li><a href="#hero">خانه</a></li>
+        <li><a href="#services">خدمات</a></li>
+        <li><a href="#gallery">گالری</a></li>
+        <li><a href="#testimonials">نظرات</a></li>
+        <li><a href="#cta">رزرو نوبت</a></li>
+      </ul>
+    </div>
+
+    <!-- خدمات ما -->
+    <div class="footer-col">
+      <h4>خدمات ما</h4>
+      <ul>
+        <li><a href="facial.html?id=1">فیشیال صورت</a></li>
+        <li><a href="facial.html?id=2">گریم عروس</a></li>
+        <li><a href="facial.html?id=3">اصلاح مو</a></li>
+        <li><a href="facial.html?id=4">شینیون</a></li>
+        <li><a href="facial.html?id=5">ناخن کاری</a></li>
+        <li><a href="facial.html?id=6">رنگ و فیشیال مو</a></li>
+      </ul>
+    </div>
+
+    <!-- اطلاعات تماس -->
+    <div class="footer-col">
+      <h4>اطلاعات تماس</h4>
+      <ul class="footer-contact">
+        <li>
+          <span class="contact-icon">📞</span>
+          <a href="tel:09123456789">۴۵۶۷ ۱۲۵ ۰۹۱۲</ش>
+        </li>
+        <li>
+          <span class="contact-icon">📞</span>
+          <a href="tel:02112345678">۵۶۷۸ ۳۲۱ ۰۲۱</a>
+        </li>
+        <li>
+          <span class="contact-icon">📍</span>
+          <span>تهران، خیابان یاسمین، بن‌بست ۱۷</span>
+        </li>
+        <li>
+          <span class="contact-icon">🕐</span>
+          <span>شنبه تا پنجشنبه ۱۰ تا ۲۰</span>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>تمامی حقوق این سایت محفوظ است © ۱۴۰۳</span>
+    <span>ساخته شده با ❤️ برای ماهرخ</span>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     JS HOOKS (منتظر کد JS شماست)
+══════════════════════════════════════════════════════════════ -->
+<script src="./js/app.js">
+  /*
+  ────────────────────────────────────────────
+   IDs و classes آماده برای JS شما:
+
+   HEADER:
+     #main-header          — هدر ثابت بالا
+
+   SERVICES:
+     #service-facial       — کارت فیشیال صورت
+     #service-bride        — کارت گریم عروس
+     #service-haircut      — کارت اصلاح مو
+     #service-updo         — کارت شینیون
+     #service-nail         — کارت ناخن کاری
+     #service-color        — کارت رنگ مو
+     .service-card         — همه کارت‌های خدمات
+
+   GALLERY:
+     #gallery-grid         — کانتینر گالری
+     .gallery-item         — هر آیتم گالری
+     .filter-btn           — دکمه‌های فیلتر
+     [data-category]       — کتگوری هر آیتم (bride / updo / color / nail)
+
+   TESTIMONIALS:
+     .dot                  — نقطه‌های اسلایدر
+     #dot-0, #dot-1, #dot-2
+
+   SECTIONS:
+     #hero, #services, #why, #gallery, #testimonials, #cta
+  ────────────────────────────────────────────
+  */
+</script>
+
+</body>
+</html>
